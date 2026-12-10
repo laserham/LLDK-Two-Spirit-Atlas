@@ -2,7 +2,7 @@ name: Two-Spirit Atlas
 type: theme
 base theme: olivero
 description: 'Custom subtheme for the Two-Spirit Atlas'
-core_version_requirement: ^10
+core_version_requirement: ^10 || ^11
 libraries:
   - two_spirit_atlas/global-styling
 regions:

@@ -90,3 +90,4 @@ sites/simpletest
 # simpletest
 /README.md
 .DS_Store
+/autoload_runtime.php

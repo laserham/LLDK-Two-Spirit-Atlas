@@ -20,9 +20,9 @@
         "drupal/auto_entitylabel": "^3.4",
         "drupal/change_author_action": "^1.2",
         "drupal/colorbox": "^2.2.1",
-        "drupal/core-composer-scaffold": "10.6.23",
-        "drupal/core-project-message": "10.6.23",
-        "drupal/core-recommended": "10.6.23",
+        "drupal/core-composer-scaffold": "11.4.14",
+        "drupal/core-project-message": "11.4.14",
+        "drupal/core-recommended": "11.4.14",
         "drupal/exif_orientation": "^1.5",
         "drupal/geofield": "^10.3.7",
         "drupal/geofield_map": "^11.1.11",
@@ -53,6 +53,7 @@
             "drupal/core-project-message": true,
             "php-http/discovery": true,
             "phpstan/extension-installer": true,
+            "symfony/runtime": true,
             "tbachert/spi": true
         }
     },
@@ -111,6 +112,6 @@
         }
     },
     "require-dev": {
-        "drupal/core-dev": "10.6.23"
+        "drupal/core-dev": "11.4.14"
     }
 }
