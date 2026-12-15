@@ -15,7 +15,7 @@
         }
     ],
     "require": {
-        "composer/installers": "^1.9",
+        "composer/installers": "^2.4",
         "drupal/administerusersbyrole": "^3.5",
         "drupal/auto_entitylabel": "^3.4",
         "drupal/change_author_action": "^1.2",
